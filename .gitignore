@@ -1,0 +1,14 @@
+# Task-local memory and acceptance artifacts
+.agent-memory/
+.acceptance-scratch/
+deepseek-acceptance-report.json
+shared-agent-memory-review.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agent Context Bridge"
+  short_description: "Compact and hand off long-running agent work"
+  default_prompt: "Use $agent-context-bridge to compact this task and prepare a safe handoff."
+
+policy:
+  allow_implicit_invocation: true
