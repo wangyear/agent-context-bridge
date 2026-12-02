@@ -57,6 +57,47 @@ cp -R agent-context-bridge/skills/agent-context-bridge ~/.codex/skills/agent-con
 
 若新 skill 没有立即被发现，请重启或重新加载 Codex 会话。可显式输入 `$agent-context-bridge` 调用，也可直接描述“长上下文交接”“多 Agent 共享记忆”等任务。
 
+## 在 Codex 对话中使用
+
+最简单的用法是在 Codex 对话中直接描述任务，不需要手动运行脚本。
+
+### 开始一个长期任务
+
+```text
+使用 $agent-context-bridge 管理这个长期任务。
+任务目标是……；请建立共享记忆并记录当前决策。
+```
+
+### 对话变长时压缩上下文
+
+```text
+使用 $agent-context-bridge 压缩当前任务上下文。
+保留目标、已完成工作、关键决策、未解决问题和下一步。
+```
+
+### 交给 DeepSeek
+
+```text
+使用 $agent-context-bridge 为 DeepSeek 生成交接包。
+让它审查当前实现，但不要修改文件；返回结构化报告。
+```
+
+### 接收并合并 DeepSeek 报告
+
+```text
+使用 $agent-context-bridge 校验并合并 DeepSeek 的报告。
+```
+
+skill 会在项目根目录维护：
+
+```text
+.agent-memory/
+├── state.json       # 当前目标、进度、决策与待办
+├── events.jsonl     # 原始事件与工具结果
+├── memories.jsonl   # 可跨会话复用的长期事实
+└── handoffs/        # 给其他 Agent 或模型的精简交接包
+```
+
 ## 快速开始
 
 在项目根目录初始化任务级存储：

@@ -57,6 +57,47 @@ cp -R agent-context-bridge/skills/agent-context-bridge ~/.codex/skills/agent-con
 
 Restart or reload Codex if it does not discover the skill immediately. Invoke it explicitly as `$agent-context-bridge`, or describe a long-context handoff or shared-agent-memory task.
 
+## Use it in a Codex conversation
+
+The simplest workflow is to state the task directly in a Codex conversation; no script command is required.
+
+### Start a long-running task
+
+```text
+Use $agent-context-bridge to manage this long-running task.
+The goal is …; create shared memory and record the current decisions.
+```
+
+### Compact a long conversation
+
+```text
+Use $agent-context-bridge to compact the current task context.
+Preserve the goal, completed work, key decisions, open questions, and next action.
+```
+
+### Hand work to DeepSeek
+
+```text
+Use $agent-context-bridge to create a handoff packet for DeepSeek.
+Ask it to review the current implementation without changing files and return a structured report.
+```
+
+### Validate and merge a DeepSeek report
+
+```text
+Use $agent-context-bridge to validate and merge DeepSeek's report.
+```
+
+The skill maintains this project-root store:
+
+```text
+.agent-memory/
+├── state.json       # current goal, progress, decisions, and to-dos
+├── events.jsonl     # raw events and tool results
+├── memories.jsonl   # durable facts reusable across sessions
+└── handoffs/        # compact handoffs for another agent or model
+```
+
 ## Quick start
 
 Initialize the task-local store from the project root:
