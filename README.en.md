@@ -29,13 +29,13 @@ The bundled DeepSeek API adapter is an analysis-only request. It cannot read pro
 After publishing, type this in Codex:
 
 ```text
-Install this skill: https://github.com/<your-account>/agent-context-bridge/tree/main/skills/agent-context-bridge
+Install this skill: https://github.com/wangyear/agent-context-bridge/tree/main/skills/agent-context-bridge
 ```
 
 Codex will use the skill installer to install that directory into its local skills folder. You can also say:
 
 ```text
-Use $skill-installer to install skills/agent-context-bridge from <your-account>/agent-context-bridge.
+Use $skill-installer to install skills/agent-context-bridge from wangyear/agent-context-bridge.
 ```
 
 ### Manual installation
@@ -43,14 +43,14 @@ Use $skill-installer to install skills/agent-context-bridge from <your-account>/
 Clone this repository, then copy the skill directory into Codex's skills directory:
 
 ```powershell
-git clone https://github.com/<your-account>/agent-context-bridge.git
+git clone https://github.com/wangyear/agent-context-bridge.git
 Copy-Item -Recurse .\agent-context-bridge\skills\agent-context-bridge "$env:USERPROFILE\.codex\skills\agent-context-bridge"
 ```
 
 On macOS/Linux:
 
 ```bash
-git clone https://github.com/<your-account>/agent-context-bridge.git
+git clone https://github.com/wangyear/agent-context-bridge.git
 mkdir -p ~/.codex/skills
 cp -R agent-context-bridge/skills/agent-context-bridge ~/.codex/skills/agent-context-bridge
 ```

@@ -29,13 +29,13 @@
 仓库发布后，在 Codex 中直接输入：
 
 ```text
-请安装这个 skill：https://github.com/<你的账号>/agent-context-bridge/tree/main/skills/agent-context-bridge
+请安装这个 skill：https://github.com/wangyear/agent-context-bridge/tree/main/skills/agent-context-bridge
 ```
 
 Codex 会使用 skill installer 将该目录安装到本地 skills 目录。也可以显式调用：
 
 ```text
-使用 $skill-installer 从 <你的账号>/agent-context-bridge 的 skills/agent-context-bridge 安装 skill。
+使用 $skill-installer 从 wangyear/agent-context-bridge 的 skills/agent-context-bridge 安装 skill。
 ```
 
 ### 手动安装
@@ -43,14 +43,14 @@ Codex 会使用 skill installer 将该目录安装到本地 skills 目录。也�
 克隆仓库后，将 skill 目录复制到 Codex 的 skills 目录：
 
 ```powershell
-git clone https://github.com/<your-account>/agent-context-bridge.git
+git clone https://github.com/wangyear/agent-context-bridge.git
 Copy-Item -Recurse .\agent-context-bridge\skills\agent-context-bridge "$env:USERPROFILE\.codex\skills\agent-context-bridge"
 ```
 
 macOS/Linux：
 
 ```bash
-git clone https://github.com/<your-account>/agent-context-bridge.git
+git clone https://github.com/wangyear/agent-context-bridge.git
 mkdir -p ~/.codex/skills
 cp -R agent-context-bridge/skills/agent-context-bridge ~/.codex/skills/agent-context-bridge
 ```
